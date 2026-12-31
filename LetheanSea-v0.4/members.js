@@ -8,8 +8,8 @@
 */
 window.LETHEAN_MEMBERS = [
   {
-    name: "示例成员",
-    alias: "可以填写常用称呼；不想公开可留空",
+    name: "gx",
+    alias: "读音寄叉，雅名霁华",
     role: "成员",
     intro: "用一两句话介绍自己。比如：喜欢画画、音乐和海边。",
     likes: ["绘画", "音乐", "海洋"],
