@@ -8,7 +8,7 @@
 */
 window.LETHEAN_MEMBERS = [
   {
-    name: "示例成员",
+    name: "gx",
     alias: "可以填写常用称呼；不想公开可留空",
     role: "成员",
     intro: "用一两句话介绍自己。比如：喜欢画画、音乐和海边。",
